@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+}
+
+body {
+   font-family: Arial, Helvetica, sans-serif; 
+}
+
+h1, h2, h3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+span {
+    color: rgb(38, 76, 138);
+    padding: 0 20px;
+    font-weight: bold;
+}
+header {
+    background-color: hsl(213, 57%, 16%);
+    color: white;
+}
+
+header img {
+    width: 160px;
+    padding: 20px;
+}
+
+nav {
+    background-color: rgb(67, 91, 116);
+    padding: 5px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav li {
+    display: inline;
+    padding: 10px;
+     font-size: 20px;
+}
+
+.container {
+    width: 1300px;
+    display: block;
+    margin: auto;
+}
+
+main {
+    background-color: lightgray;
+    padding: 25px 0;
+}
+
+.notice {
+    background-color: rgb(219, 93, 43);
+    color: white;
+    padding: 15px 0;
+    font-weight: bold;
+    text-align: center;
+
+}
+
+.heroSection {
+    background-image: url(assets/bg-image.png);
+    color: white;
+    text-align: center;
+    margin: 25px 0;
+    padding: 25px 0;
+    background-size: contain;
+}
+
+.section1 {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    font-size: 20px;
+}
+
+.sectionTitle h3, .sectionTitle p {
+   display: inline;
+   position: relative;
+   top: -10px;
+   font-size: 20px;
+}
+
+.cardContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 120px;
+
+}
+.card1 {
+    background-image: url(assets/img_1.jpg);
+    width: 280px;
+    height: 350px;
+    background-size: cover;
+    border-radius: 15px;
+}
+
+.card2 {
+     background-image: url(assets/img_2.jpg);
+    width: 280px;
+    height: 350px;
+    background-size: cover;
+    border-radius: 15px;
+}
+
+.card3 {
+     background-image: url(assets/img_3.jpg);
+    width: 280px;
+    height: 350px;
+    background-size: cover;
+    border-radius: 15px;
+}
+
+.card4 {
+     background-image: url(assets/img_4.jpg);
+    width: 280px;
+    height: 350px;
+    background-size: cover;
+    border-radius: 15px;
+}
+
+.section2 {
+    padding: 25px 0;
+}
+
+.section2 img {
+    width: 100%;
+}
+
+.heroSection2 {
+    text-align: center;
+    margin: 20px;
+    font-size: 25px;
+}
+
+.topFooter {
+    background-color: rgb(67, 91, 116);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.bottomFooter {
+    background-color: hsl(213, 57%, 16%);
+    text-align: center;
+    padding: 60px;
+}
+
